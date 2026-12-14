@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="28" fill="#EEF8F3"/>
+  <text x="56" y="84" fill="#1C2FB9" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="600">Script review</text>
+  <text x="56" y="128" fill="#131313" font-family="Poppins, Arial, sans-serif" font-size="20">A clinician accepts the words before a live call.</text>
+  <rect x="56" y="168" width="848" height="280" rx="18" fill="#ffffff"/>
+  <text x="84" y="220" fill="#131313" font-family="Poppins, Arial, sans-serif" font-size="22">May say: two open times, the clinic address, a stop if the patient asks for a person.</text>
+  <text x="84" y="280" fill="#131313" font-family="Poppins, Arial, sans-serif" font-size="22">May not say: a diagnosis, a new dose, or that the visit is unnecessary.</text>
+  <rect x="84" y="340" width="220" height="56" rx="28" fill="#1C2FB9"/>
+  <text x="118" y="376" fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="600">Accepted</text>
+</svg>
