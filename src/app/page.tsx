@@ -1,12 +1,6 @@
-import fs from "fs";
-import path from "path";
 import type { Metadata } from "next";
 import { site } from "@/config/site";
-
-const htmlContent = fs.readFileSync(
-  path.join(process.cwd(), "public", "rendered_homepage.html"),
-  "utf8",
-);
+import { capturedHomepageHtml } from "@/lib/captured-homepage";
 
 export const metadata: Metadata = {
   title: { absolute: `${site.brand} — ${site.heroTitle}` },
@@ -21,6 +15,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const htmlContent = await capturedHomepageHtml();
   return <div className="elementor-kit-5 cinthara-home" dangerouslySetInnerHTML={{ __html: htmlContent }} />;
 }

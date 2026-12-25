@@ -4,7 +4,7 @@ export const site = {
   slug: "cinthara",
   domain: "cinthara.site",
   url: "https://cinthara.site",
-  email: "lanreadelowo@cinthara.site",
+  email: "adedayooluwatimileyin@cinthara.site",
   city: "Lagos",
   country: "Nigeria",
   founded: "2026",
@@ -16,7 +16,7 @@ export const site = {
   mission:
     "Clinics lose people in the gap between a visit and the next phone call. Cinthara makes those calls. A clinician still decides what the answer means.",
   banner:
-    "Mira 2 is Cinthara’s voice for scheduling, intake, and follow-up. A clinician still makes the medical decision.",
+    "Cinthara is an AI clinical startup. The voice books, takes intake, and follows up. A clinician still makes the medical decision.",
   heroJobs: "Four jobs on the phone:",
   heroJobsEmphasis: "scheduling, intake, follow-up",
   heroJobsTail: "and a handoff to a clinician.",
@@ -28,13 +28,13 @@ export const site = {
   safetyLine: "Early scripts, reviewed before any live call",
   trustTitle: "Made for the desks that book, greet, and follow up",
   quotesTitle: "What clinic desks ask the voice to carry",
-  modelsTitle: "The Mira family of voices",
-  modelsLead: "Four voices. Pick the one that matches the call.",
+  modelsTitle: "One voice for the clinic desk",
+  modelsLead: "Scheduling, intake, and follow-up. The same voice, three jobs.",
   modelNote:
-    "Mira 2 places the call, reads the answer, and writes a note a clinician can accept or discard. It does not diagnose.",
+    "The voice places the call, reads the answer, and writes a note a clinician can accept or discard. It does not diagnose.",
   validationTitle: "Every script is read by a clinician before it goes live",
   validationStat: "Scripts are rehearsed in Lagos before a clinic turns a call on",
-  whoTitle: "Lanre Adelowo and Maugost are building Cinthara in Lagos",
+  whoTitle: "Adedayo Oluwatimileyin and Maugost are building Cinthara in Lagos",
   pressTitle: "What the voice will not do",
   studioTitle: "Studio",
   studioHome: "Home city",
@@ -185,7 +185,7 @@ export const site = {
   ],
   jobs: ["Scheduling", "Intake", "Follow-up", "Handoff"],
   founders: [
-    { name: "Lanre Adelowo", role: "Founder", url: "https://lanre.wtf" },
+    { name: "Adedayo Oluwatimileyin", role: "Founder", url: "" },
     { name: "Maugost", role: "Co-founder", url: "https://mtellect.github.io/" },
   ],
   labelRoutes: {
@@ -199,7 +199,7 @@ export const site = {
     Product: "/product",
     Team: "/team",
     Contact: "/contact",
-    "Mira 2": "/mira-2",
+    "The voice": "/mira-2",
     Research: "/research",
     "Voice Research": "/voice-research",
     "Care Research": "/care-research",
@@ -209,7 +209,7 @@ export const site = {
     "Clinic Grants": "/clinic-grants",
     "Voice Residency": "/voice-residency",
     "Review Residency": "/review-residency",
-    "Life Sciences": "/life-sciences",
+    "For clinics": "/life-sciences",
   } as Record<string, string>,
   pages: {
     safety: {
@@ -221,11 +221,11 @@ export const site = {
       ],
     },
     "mira-2": {
-      title: "Mira 2",
+      title: "The voice",
       paragraphs: [
-        "Mira 2 is the voice Cinthara uses for scheduling, intake, and follow-up.",
-        "Ultra carries a long follow-up. Pro handles intake that branches. Flash sends the day-before reminder. Nano fills an open slot.",
-        "Each voice writes a note. None of them makes the medical decision.",
+        "The voice is Cinthara’s product. An AI clinical startup in Lagos uses it for scheduling, intake, and follow-up.",
+        "A long follow-up, an intake that branches, a day-before reminder, and an open slot all run on that one voice.",
+        "Every call writes a note. None of them makes the medical decision.",
       ],
     },
     skills: {
@@ -260,7 +260,7 @@ export const site = {
       title: "Voice Research",
       paragraphs: [
         "Voice research at Cinthara is about a phone call a patient can follow: a time, a question, a stop.",
-        "Mira 2 is the voice under that work. It does not diagnose.",
+        "The voice under that work does not diagnose.",
       ],
     },
     "care-research": {
@@ -273,7 +273,7 @@ export const site = {
     company: {
       title: "Company",
       paragraphs: [
-        "Cinthara is a studio in Lagos, Nigeria, founded in 2026 by Lanre Adelowo and Maugost.",
+        "Cinthara is a studio in Lagos, Nigeria, founded in 2026 by Adedayo Oluwatimileyin and Maugost.",
         "We build a voice that calls patients for scheduling, intake, and follow-up.",
         "CAC registration RC-PENDING-OWNER is pending. It is not a certificate.",
       ],
@@ -296,7 +296,7 @@ export const site = {
       title: "Press",
       paragraphs: [
         "Press notes about Cinthara go out from Lagos.",
-        "Write to lanreadelowo@cinthara.site.",
+        "Write to adedayooluwatimileyin@cinthara.site.",
       ],
     },
     blog: {
@@ -309,7 +309,7 @@ export const site = {
       title: "Careers",
       paragraphs: [
         "Cinthara is hiring in Lagos for people who can write a careful call and sit with a clinician while it is reviewed.",
-        "Write to lanreadelowo@cinthara.site.",
+        "Write to adedayooluwatimileyin@cinthara.site.",
       ],
     },
     "clinic-grants": {
@@ -334,9 +334,9 @@ export const site = {
       ],
     },
     "life-sciences": {
-      title: "Life Sciences",
+      title: "For clinics",
       paragraphs: [
-        "A life-sciences team can ask Cinthara to place a non-diagnostic call: a reminder, a start-of-therapy check-in, or a question the protocol already allows.",
+        "Cinthara is built for clinics. A clinic asks the voice to place a non-diagnostic call: a reminder, a start-of-therapy check-in, or a question the protocol already allows.",
         "The call does not prescribe and does not enroll someone in care by itself.",
       ],
     },
@@ -386,16 +386,16 @@ export const site = {
     "We collect the name, work email, clinic, and the call types you ask for on the sign-up form. We do not create a signed-in session from that form.",
     "Patient calls, when a clinic later turns them on, are placed only from a script a clinician has accepted. Cinthara does not diagnose or prescribe.",
     "We do not sell personal information. We share it with the people who host this site and deliver email, only so the service can run.",
-    "You can ask what we hold, or ask us to delete it, by writing to lanreadelowo@cinthara.site.",
+    "You can ask what we hold, or ask us to delete it, by writing to adedayooluwatimileyin@cinthara.site.",
     "Cinthara is based in Lagos, Nigeria. CAC registration RC-PENDING-OWNER is pending and is not a certificate.",
   ],
   terms: [
     "These terms cover use of the Cinthara site and a request for a clinic account.",
-    "Sign-up does not create a session and does not turn calls on. We review the account and write back from lanreadelowo@cinthara.site.",
+    "Sign-up does not create a session and does not turn calls on. We review the account and write back from adedayooluwatimileyin@cinthara.site.",
     "Cinthara calls patients for scheduling, intake, and follow-up. The medical decision stays with a clinician. The voice does not diagnose or prescribe.",
     "Do not send patient names or clinical records through the public sign-up form.",
     "The site is operated by Cinthara from Lagos, Nigeria. CAC registration RC-PENDING-OWNER is pending and is not a certificate.",
-    "Lagos, Nigeria is the place of business. Questions go to lanreadelowo@cinthara.site.",
+    "Lagos, Nigeria is the place of business. Questions go to adedayooluwatimileyin@cinthara.site.",
   ],
 };
 

@@ -13,7 +13,9 @@ export const metadata: Metadata = {
   title: { default: title, template: `%s — ${site.brand}` },
   description: site.oneLiner,
   applicationName: site.brand,
-  authors: site.founders.map((founder) => ({ name: founder.name, url: founder.url })),
+  authors: site.founders.map((founder) =>
+    founder.url ? { name: founder.name, url: founder.url } : { name: founder.name },
+  ),
   alternates: { canonical: "/" },
   openGraph: {
     title,

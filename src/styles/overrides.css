@@ -247,3 +247,46 @@ header img[src="/logo.svg"] {
 .cinthara-footer p {
   margin: 0;
 }
+
+.elementor-2 {
+  overflow-x: clip;
+}
+
+.elementor-heading-title img,
+img[src*="info-circle"],
+img[src*="/textures/"] {
+  width: 22px !important;
+  height: 22px !important;
+  max-width: 22px !important;
+  max-height: 22px !important;
+  display: inline-block !important;
+  vertical-align: -3px;
+}
+
+.elementor svg,
+.e-font-icon-svg {
+  width: 1em !important;
+  height: 1em !important;
+  max-width: 28px !important;
+  max-height: 28px !important;
+}
+
+.elementor-widget-image img,
+img[src*="/marks/"] {
+  width: auto !important;
+  max-width: 220px !important;
+  height: auto !important;
+}
+
+.elementor-widget-theme-site-logo img,
+header img[src*="logo"] {
+  width: 168px !important;
+  max-width: 168px !important;
+  max-height: 48px !important;
+}
+
+audio,
+.jet-audio,
+.mejs-container {
+  max-width: 280px;
+}

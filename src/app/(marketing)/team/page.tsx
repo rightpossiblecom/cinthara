@@ -13,12 +13,14 @@ export default function TeamPage() {
     <Doc title="Team" lede={`${site.brand} is built in ${site.city}, ${site.country}.`}>
       <ul className="cinthara-team">
         {site.founders.map((founder) => (
-          <li key={founder.url}>
+          <li key={founder.name}>
             <strong>{founder.name}</strong>
             <p>{founder.role}</p>
-            <p>
-              <a href={founder.url}>{founder.url}</a>
-            </p>
+            {founder.url ? (
+              <p>
+                <a href={founder.url}>{founder.url}</a>
+              </p>
+            ) : null}
           </li>
         ))}
       </ul>

@@ -1,7 +1,7 @@
 PROJECT: Cinthara
 STATUS: SHIPPED
 REFERENCE: https://hippocraticai.com/ (layout, type, and visual system only)
-NEW BRAND: Cinthara — cinthara.site — Lagos, Nigeria — lanreadelowo@cinthara.site
+NEW BRAND: Cinthara — cinthara.site — Lagos, Nigeria — Adedayo Oluwatimileyin, adedayooluwatimileyin@cinthara.site
 ONE-LINE PITCH: Cinthara calls patients for scheduling, intake, and follow-up, and leaves the medical decision with a clinician.
 COMPLETED:
 - Fresh Next.js App Router app with TypeScript and Tailwind, scaffolded with pnpm at startup/apps/cinthara

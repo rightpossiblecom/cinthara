@@ -16,7 +16,9 @@ export function GET() {
     `CAC registration: ${site.registration} (${site.registrationLabel}, not a certificate)`,
     "",
     "Founders:",
-    ...site.founders.map((founder) => `- ${founder.name}, ${founder.role}, ${founder.url}`),
+    ...site.founders.map((founder) =>
+      founder.url ? `- ${founder.name}, ${founder.role}, ${founder.url}` : `- ${founder.name}, ${founder.role}`,
+    ),
     "",
     "What the product does:",
     ...site.howItWorks.map((step) => `- ${step.title}: ${step.body}`),

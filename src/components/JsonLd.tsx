@@ -16,10 +16,10 @@ export function JsonLd() {
     founder: site.founders.map((founder) => ({
       "@type": "Person",
       name: founder.name,
-      url: founder.url,
       jobTitle: founder.role,
+      ...(founder.url ? { url: founder.url } : {}),
     })),
-    sameAs: site.founders.map((founder) => founder.url),
+    sameAs: site.founders.map((founder) => founder.url).filter(Boolean),
     description: site.oneLiner,
   };
 
